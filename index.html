@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NOVA — Halo H1 over-ear headphones</title>
+<meta name="description" content="Halo H1 by NOVA: a 40 mm beryllium driver in a machined aluminium chamber. 60 hours of playback, 4 Hz to 40 kHz, three finishes.">
+<meta name="theme-color" content="#0B0A09">
+<script>document.documentElement.className+=" js";</script>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="gHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C9A227" stop-opacity=".30"/>
+      <stop offset="55%" stop-color="#C9A227" stop-opacity=".07"/>
+      <stop offset="100%" stop-color="#C9A227" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gBand" x1="0" y1="0" x2=".6" y2="1">
+      <stop offset="0%" stop-color="var(--band-hi,#5A5145)"/>
+      <stop offset="42%" stop-color="var(--band,#332D27)"/>
+      <stop offset="100%" stop-color="var(--band-lo,#15120F)"/>
+    </linearGradient>
+    <linearGradient id="gCup" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0%" stop-color="var(--cup-hi,#3A342C)"/>
+      <stop offset="52%" stop-color="var(--cup,#221E1A)"/>
+      <stop offset="100%" stop-color="var(--cup-lo,#100E0C)"/>
+    </linearGradient>
+    <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F0D68C"/>
+      <stop offset="48%" stop-color="#C9A227"/>
+      <stop offset="100%" stop-color="#8A6B14"/>
+    </linearGradient>
+    <radialGradient id="gPad" cx="40%" cy="28%" r="82%">
+      <stop offset="0%" stop-color="#2E2823"/>
+      <stop offset="55%" stop-color="#16130F"/>
+      <stop offset="100%" stop-color="#090807"/>
+    </radialGradient>
+    <filter id="fBlur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="fGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+</svg>
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+<a class="skip" href="#lineup">Skip to the shop</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="NOVA, back to top">
+      <span class="brand-mark">NOVA</span><span class="brand-sub">Audio</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#tech">Technology</a>
+      <a href="#specs">Specs</a>
+      <a href="#finish">Finish</a>
+      <a href="#lineup">Lineup</a>
+    </nav>
+    <button class="cart-btn" id="cartBtn" aria-haspopup="dialog" aria-controls="cart" aria-expanded="false">
+      <span>Cart</span><b id="cartCount">0</b>
+    </button>
+  </div>
+</header>
+
+<nav class="dots" id="dots" aria-label="Page sections">
+  <a href="#hero" data-dot="hero"><span>Halo H1</span></a>
+  <a href="#tech" data-dot="tech"><span>Technology</span></a>
+  <a href="#specs" data-dot="specs"><span>Specs</span></a>
+  <a href="#finish" data-dot="finish"><span>Finish</span></a>
+  <a href="#lineup" data-dot="lineup"><span>Lineup</span></a>
+</nav>
+
+<main id="top">
+
+  <!-- ── hero ─────────────────────────────────────────────── -->
+  <section class="hero" id="hero">
+    <div class="hero-halo" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><i></i>Halo H1 — over-ear</p>
+        <h1 class="display">
+          <span class="line"><span>Listen</span></span>
+          <span class="line"><span><em>closer.</em></span></span>
+        </h1>
+        <p class="lede reveal">A 40&nbsp;mm beryllium driver in a chamber milled from one block of aluminium. Halo H1 keeps the room out and puts the recording in.</p>
+        <div class="hero-cta reveal">
+          <button class="btn btn-gold" data-add="halo-h1">
+            <span>Shop Halo H1</span><span class="btn-tail">$349</span>
+          </button>
+          <a class="btn btn-ghost" href="#tech">See the engineering</a>
+        </div>
+        <ul class="hero-meta mono reveal">
+          <li>60&nbsp;h battery</li><li>320&nbsp;g</li><li>4&nbsp;Hz – 40&nbsp;kHz</li>
+        </ul>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <svg class="headphone" viewBox="0 0 560 560" role="img" aria-label="Halo H1 over-ear headphones">
+          <ellipse cx="280" cy="290" rx="250" ry="230" fill="url(#gHalo)"/>
+          <g class="halo-rings" fill="none" stroke="#C9A227">
+            <circle cx="280" cy="290" r="214" stroke-opacity=".20" stroke-dasharray="2 10"/>
+            <circle cx="280" cy="290" r="170" stroke-opacity=".14" stroke-dasharray="2 16"/>
+            <circle cx="280" cy="290" r="128" stroke-opacity=".10" stroke-dasharray="2 22"/>
+          </g>
+          <ellipse cx="280" cy="524" rx="166" ry="13" fill="#000" opacity=".65" filter="url(#fBlur)"/>
+
+          <g class="hp">
+            <path d="M156 292 C156 100 404 100 404 292" fill="none" stroke="url(#gBand)" stroke-width="38" stroke-linecap="round"/>
+            <path d="M156 292 C156 100 404 100 404 292" fill="none" stroke="#F4EFE7" stroke-opacity=".20" stroke-width="3.5" stroke-linecap="round" transform="translate(0,-12)"/>
+            <path d="M156 292 C156 100 404 100 404 292" fill="none" stroke="#000" stroke-opacity=".35" stroke-width="3" stroke-linecap="round" transform="translate(0,12)"/>
+
+            <text x="280" y="153" text-anchor="middle" fill="#F4EFE7" fill-opacity=".42" font-family="'JetBrains Mono',monospace" font-size="9.5" letter-spacing="3.4">NOVA</text>
+            <rect x="140" y="272" width="32" height="56" rx="14" fill="#1A1714"/>
+            <rect x="388" y="272" width="32" height="56" rx="14" fill="#1A1714"/>
+
+            <g class="cup">
+              <rect x="84" y="272" width="152" height="208" rx="72" fill="url(#gCup)" stroke="url(#gGold)" stroke-opacity=".38"/>
+              <ellipse cx="156" cy="376" rx="58" ry="80" fill="url(#gPad)"/>
+              <ellipse cx="156" cy="376" rx="47" ry="67" fill="none" stroke="#F4EFE7" stroke-opacity=".07"/>
+              <ellipse cx="156" cy="312" rx="46" ry="17" fill="#F4EFE7" opacity=".05"/>
+            </g>
+            <g class="cup">
+              <rect x="324" y="272" width="152" height="208" rx="72" fill="url(#gCup)" stroke="url(#gGold)" stroke-opacity=".38"/>
+              <ellipse cx="404" cy="376" rx="58" ry="80" fill="url(#gPad)"/>
+              <ellipse cx="404" cy="376" rx="47" ry="67" fill="none" stroke="#F4EFE7" stroke-opacity=".07"/>
+              <ellipse cx="404" cy="312" rx="46" ry="17" fill="#F4EFE7" opacity=".05"/>
+            </g>
+          </g>
+        </svg>
+        <p class="art-tag mono">Fig. 01 — Halo H1, obsidian</p>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true"><span class="mono">Scroll</span><i></i></div>
+  </section>
+
+  <!-- ── technology (pinned) ──────────────────────────────── -->
+  <section class="tech" id="tech">
+    <div class="tech-inner">
+      <div class="wrap tech-grid">
+        <div class="tech-art" aria-hidden="true">
+          <svg class="blueprint" viewBox="0 0 520 520">
+            <g class="bp-grid" fill="none" stroke="#C9A227" stroke-opacity=".14">
+              <circle cx="260" cy="260" r="228" stroke-dasharray="1 10"/>
+              <circle cx="260" cy="260" r="176" stroke-dasharray="1 14"/>
+              <circle cx="260" cy="260" r="124" stroke-dasharray="1 18"/>
+              <line x1="260" y1="10" x2="260" y2="510" stroke-opacity=".06"/>
+              <line x1="10" y1="260" x2="510" y2="260" stroke-opacity=".06"/>
+            </g>
+
+            <g class="bp-pad" fill="none" stroke="#8A8175" stroke-opacity=".5">
+              <ellipse cx="260" cy="260" rx="150" ry="150" stroke-dasharray="4 6"/>
+            </g>
+
+            <g class="bp-chamber">
+              <circle cx="260" cy="260" r="118" fill="none" stroke="#4A4238" stroke-width="18"/>
+              <circle cx="260" cy="260" r="118" fill="none" stroke="#C9A227" stroke-opacity=".45" stroke-width="1.5"/>
+              <circle cx="260" cy="260" r="104" fill="none" stroke="#F4EFE7" stroke-opacity=".10"/>
+              <g stroke="#C9A227" stroke-opacity=".55">
+                <line x1="260" y1="146" x2="260" y2="126"/><line x1="260" y1="374" x2="260" y2="394"/>
+                <line x1="146" y1="260" x2="126" y2="260"/><line x1="374" y1="260" x2="394" y2="260"/>
+              </g>
+            </g>
+
+            <g class="bp-driver">
+              <circle cx="260" cy="260" r="76" fill="#15120F" stroke="#F4EFE7" stroke-opacity=".16"/>
+              <circle cx="260" cy="260" r="58" fill="none" stroke="#2A2521" stroke-width="10"/>
+              <circle cx="260" cy="260" r="30" fill="none" stroke="url(#gGold)" stroke-width="2"/>
+              <circle cx="260" cy="260" r="11" fill="url(#gGold)"/>
+            </g>
+
+            <g class="bp-label mono" fill="#A29A8C" font-size="9" letter-spacing="1.6">
+              <text x="12" y="26">40 MM · BERYLLIUM</text>
+              <text x="12" y="42" fill="#C9A227">CHAMBER · AL 6061</text>
+              <text x="12" y="480">PAD · MEMORY FOAM</text>
+              <text x="12" y="496" fill="#C9A227">VENTED BY HAND</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="tech-copy">
+          <p class="eyebrow reveal"><i></i>Engineering</p>
+          <div class="chapters" id="chapters">
+            <article class="chapter" data-ch="0">
+              <p class="ch-no mono">01 / 03</p>
+              <h2>Driver</h2>
+              <p>Beryllium is stiff and light. The 40&nbsp;mm dome moves without flexing, so the first millisecond of a snare reaches you intact — no softening, no smear.</p>
+            </article>
+            <article class="chapter" data-ch="1">
+              <p class="ch-no mono">02 / 03</p>
+              <h2>Chamber</h2>
+              <p>Each cup is milled from one billet, then vented by hand. Nine grams of brass sit behind the magnet to soak up the resonance an empty shell would add.</p>
+            </article>
+            <article class="chapter" data-ch="2">
+              <p class="ch-no mono">03 / 03</p>
+              <h2>Voice</h2>
+              <p>Voice ID plays six tones for eight seconds, maps your ear canal, and writes a correction curve the amplifier follows for the rest of the session.</p>
+            </article>
+          </div>
+          <div class="ch-track" aria-hidden="true"><i id="chBar"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── specs ────────────────────────────────────────────── -->
+  <section class="specs" id="specs">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow reveal"><i></i>Measured, not claimed</p>
+        <h2 class="h2 reveal">The numbers we<br>publish anyway.</h2>
+      </header>
+      <div class="spec-grid">
+        <article class="spec reveal">
+          <p class="mono spec-k">Driver</p>
+          <p class="spec-v"><span data-count="40">40</span><i>mm</i></p>
+          <p class="spec-d">Beryllium dome, copper-clad voice coil.</p>
+        </article>
+        <article class="spec reveal">
+          <p class="mono spec-k">Response</p>
+          <p class="spec-v"><span data-count="4">4</span><i>Hz</i><b>–</b><span data-count="40">40</span><i>kHz</i></p>
+          <p class="spec-d">Measured at 94 dB, ±3 dB window.</p>
+        </article>
+        <article class="spec reveal">
+          <p class="mono spec-k">Playback</p>
+          <p class="spec-v"><span data-count="60">60</span><i>h</i></p>
+          <p class="spec-d">Noise cancelling on, 60% volume.</p>
+        </article>
+        <article class="spec reveal">
+          <p class="mono spec-k">Mass</p>
+          <p class="spec-v"><span data-count="320">320</span><i>g</i></p>
+          <p class="spec-d">With pads and cable, weighed on a bench.</p>
+        </article>
+        <article class="spec reveal">
+          <p class="mono spec-k">Noise floor</p>
+          <p class="spec-v"><span data-count="48">48</span><i>dB</i></p>
+          <p class="spec-d">Attenuation at 200 Hz, adaptive mode.</p>
+        </article>
+        <article class="spec reveal">
+          <p class="mono spec-k">Top-up</p>
+          <p class="spec-v"><span data-count="5">5</span><i>min</i></p>
+          <p class="spec-d">On USB-C, for seven hours of listening.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── finish ───────────────────────────────────────────── -->
+  <section class="finish" id="finish">
+    <div class="wrap finish-grid">
+      <div class="finish-art" aria-hidden="true">
+        <div class="finish-glow"></div>
+        <svg class="headphone hp-finish" viewBox="0 0 560 560" aria-hidden="true">
+          <ellipse cx="280" cy="524" rx="156" ry="12" fill="#000" opacity=".65" filter="url(#fBlur)"/>
+          <path d="M156 292 C156 100 404 100 404 292" fill="none" stroke="url(#gBand)" stroke-width="38" stroke-linecap="round"/>
+          <path d="M156 292 C156 100 404 100 404 292" fill="none" stroke="#F4EFE7" stroke-opacity=".20" stroke-width="3.5" stroke-linecap="round" transform="translate(0,-12)"/>
+          <path d="M156 292 C156 100 404 100 404 292" fill="none" stroke="#000" stroke-opacity=".35" stroke-width="3" stroke-linecap="round" transform="translate(0,12)"/>
+          <rect x="140" y="272" width="32" height="56" rx="14" fill="var(--band-lo,#15120F)"/>
+          <rect x="388" y="272" width="32" height="56" rx="14" fill="var(--band-lo,#15120F)"/>
+          <g class="cup">
+              <rect x="84" y="272" width="152" height="208" rx="72" fill="url(#gCup)" stroke="url(#gGold)" stroke-opacity=".38"/>
+              <ellipse cx="156" cy="376" rx="58" ry="80" fill="url(#gPad)"/>
+              <ellipse cx="156" cy="376" rx="47" ry="67" fill="none" stroke="#F4EFE7" stroke-opacity=".07"/>
+              <ellipse cx="156" cy="312" rx="46" ry="17" fill="#F4EFE7" opacity=".05"/>
+            </g>
+          <g class="cup">
+              <rect x="324" y="272" width="152" height="208" rx="72" fill="url(#gCup)" stroke="url(#gGold)" stroke-opacity=".38"/>
+              <ellipse cx="404" cy="376" rx="58" ry="80" fill="url(#gPad)"/>
+              <ellipse cx="404" cy="376" rx="47" ry="67" fill="none" stroke="#F4EFE7" stroke-opacity=".07"/>
+              <ellipse cx="404" cy="312" rx="46" ry="17" fill="#F4EFE7" opacity=".05"/>
+            </g>
+        </svg>
+      </div>
+
+      <div class="finish-copy">
+        <p class="eyebrow reveal"><i></i>Finish</p>
+        <h2 class="h2 reveal">Three ways<br>to look at it.</h2>
+        <p class="lede reveal" id="finishDesc">Obsidian — anodised, matte, and completely uninterested in fingerprints.</p>
+        <div class="swatches reveal" role="group" aria-label="Choose a finish">
+          <button class="swatch is-on" data-finish="obsidian" aria-pressed="true">
+            <i style="--s1:#3A342C;--s2:#0F0D0B"></i><span>Obsidian</span>
+          </button>
+          <button class="swatch" data-finish="bone" aria-pressed="false">
+            <i style="--s1:#F1E9DC;--s2:#C9BBA4"></i><span>Bone</span>
+          </button>
+          <button class="swatch" data-finish="aurum" aria-pressed="false">
+            <i style="--s1:#E7C86A;--s2:#8A6B14"></i><span>Aurum</span>
+          </button>
+        </div>
+        <button class="btn btn-gold reveal" data-add="halo-h1">
+          <span>Add <b id="finishName">Obsidian</b> to cart</span><span class="btn-tail">$349</span>
+        </button>
+        <p class="fine reveal">Free shipping · 30-day returns · 2-year warranty</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── lineup ───────────────────────────────────────────── -->
+  <section class="lineup" id="lineup">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow reveal"><i></i>Lineup</p>
+        <h2 class="h2 reveal">Three rooms,<br>three sizes.</h2>
+      </header>
+
+      <div class="cards">
+        <article class="card reveal" data-sku="halo-h1">
+          <div class="card-art">
+            <svg viewBox="0 0 300 280" aria-hidden="true">
+              <ellipse cx="150" cy="242" rx="86" ry="8" fill="#000" opacity=".5" filter="url(#fBlur)"/>
+              <path d="M92 160 C92 74 208 74 208 160" fill="none" stroke="url(#gBand)" stroke-width="20" stroke-linecap="round"/>
+              <path d="M92 160 C92 74 208 74 208 160" fill="none" stroke="#F4EFE7" stroke-opacity=".18" stroke-width="2" stroke-linecap="round" transform="translate(0,-7)"/>
+              <rect x="62" y="148" width="78" height="104" rx="36" fill="url(#gCup)" stroke="url(#gGold)" stroke-opacity=".38"/>
+              <ellipse cx="101" cy="200" rx="29" ry="40" fill="url(#gPad)"/>
+              <rect x="160" y="148" width="78" height="104" rx="36" fill="url(#gCup)" stroke="url(#gGold)" stroke-opacity=".38"/>
+              <ellipse cx="199" cy="200" rx="29" ry="40" fill="url(#gPad)"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <p class="mono card-k">Over-ear · 60 h</p>
+            <h3>Halo H1</h3>
+            <p class="card-d">The reference pair. Beryllium driver, aluminium chamber, adaptive noise floor.</p>
+            <div class="card-foot">
+              <span class="price">$349</span>
+              <button class="btn btn-line" data-add="halo-h1">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-sku="halo-studio">
+          <div class="card-art">
+            <svg viewBox="0 0 300 280" aria-hidden="true">
+              <ellipse cx="150" cy="242" rx="86" ry="8" fill="#000" opacity=".5" filter="url(#fBlur)"/>
+              <path d="M92 160 C92 74 208 74 208 160" fill="none" stroke="url(#gGold)" stroke-width="18" stroke-linecap="round"/>
+              <rect x="62" y="148" width="78" height="104" rx="36" fill="url(#gCup)" stroke="url(#gGold)" stroke-opacity=".38"/>
+              <ellipse cx="101" cy="200" rx="29" ry="40" fill="url(#gPad)"/>
+              <rect x="160" y="148" width="78" height="104" rx="36" fill="url(#gCup)" stroke="url(#gGold)" stroke-opacity=".38"/>
+              <ellipse cx="199" cy="200" rx="29" ry="40" fill="url(#gPad)"/>
+              <path d="M199 252 q2 18 -26 22" fill="none" stroke="#8A8175" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <p class="mono card-k">Over-ear · wired</p>
+            <h3>Halo Studio</h3>
+            <p class="card-d">Halo H1 with a balanced cable and a flatter curve for mixing at low volume.</p>
+            <div class="card-foot">
+              <span class="price">$429</span>
+              <button class="btn btn-line" data-add="halo-studio">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-sku="pulse">
+          <div class="card-art">
+            <svg viewBox="0 0 300 280" aria-hidden="true">
+              <ellipse cx="150" cy="240" rx="62" ry="7" fill="#000" opacity=".45" filter="url(#fBlur)"/>
+              <g>
+                <rect x="106" y="146" width="30" height="56" rx="15" fill="url(#gCup)" stroke="url(#gGold)" stroke-opacity=".32"/>
+                <circle cx="121" cy="140" r="25" fill="url(#gCup)" stroke="url(#gGold)" stroke-opacity=".32"/>
+                <circle cx="121" cy="140" r="12" fill="url(#gPad)"/>
+              </g>
+              <g>
+                <rect x="164" y="146" width="30" height="56" rx="15" fill="url(#gCup)" stroke="url(#gGold)" stroke-opacity=".32"/>
+                <circle cx="179" cy="140" r="25" fill="url(#gCup)" stroke="url(#gGold)" stroke-opacity=".32"/>
+                <circle cx="179" cy="140" r="12" fill="url(#gPad)"/>
+              </g>
+            </svg>
+          </div>
+          <div class="card-body">
+            <p class="mono card-k">In-ear · 8 h</p>
+            <h3>Pulse</h3>
+            <p class="card-d">The Halo curve in a 4.6 g shell. Case charges three times over.</p>
+            <div class="card-foot">
+              <span class="price">$179</span>
+              <button class="btn btn-line" data-add="pulse">Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── voices ───────────────────────────────────────────── -->
+  <section class="voices" id="voices">
+    <div class="wrap">
+      <p class="eyebrow reveal"><i></i>Owners</p>
+      <div class="quotes">
+        <figure class="quote reveal">
+          <blockquote>The first pair I have worn through a whole eight-hour session and forgotten about.</blockquote>
+          <figcaption class="mono">Layla N. — mastering engineer</figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <blockquote>Bass is honest. Nothing in the low end is flattered, and nothing is missing either.</blockquote>
+          <figcaption class="mono">Karim S. — producer</figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <blockquote>I can hear the room mics on records I have known for twenty years.</blockquote>
+          <figcaption class="mono">Ana P. — sound editor</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── buy ──────────────────────────────────────────────── -->
+  <section class="buy" id="buy">
+    <div class="wrap buy-inner reveal">
+      <div class="buy-art" aria-hidden="true">
+        <svg viewBox="0 0 560 560">
+          <path d="M156 292 C156 100 404 100 404 292" fill="none" stroke="url(#gBand)" stroke-width="38" stroke-linecap="round"/>
+          <rect x="76" y="268" width="160" height="216" rx="62" fill="url(#gCup)" stroke="url(#gGold)" stroke-opacity=".38"/>
+          <ellipse cx="156" cy="374" rx="58" ry="80" fill="url(#gPad)"/>
+          <rect x="324" y="268" width="160" height="216" rx="62" fill="url(#gCup)" stroke="url(#gGold)" stroke-opacity=".38"/>
+          <ellipse cx="404" cy="374" rx="58" ry="80" fill="url(#gPad)"/>
+        </svg>
+      </div>
+      <p class="eyebrow"><i></i>In stock</p>
+      <h2 class="h2">Take it home.</h2>
+      <p class="lede">Halo H1 ships in two days, in a case milled from the same aluminium. Thirty days to change your mind.</p>
+      <div class="buy-row">
+        <button class="btn btn-gold" data-add="halo-h1"><span>Shop Halo H1</span><span class="btn-tail">$349</span></button>
+        <span class="mono buy-note">Free shipping · Cairo in 2 days</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <span class="brand-mark">NOVA</span>
+      <p class="fine">NOVA is a fictional brand. This page is a design demo: the cart works, the checkout does not take money.</p>
+    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="#tech">Technology</a><a href="#specs">Specs</a><a href="#lineup">Lineup</a><a href="#buy">Buy</a>
+    </nav>
+    <p class="fine mono">© 2026 NOVA Audio — demo</p>
+  </div>
+</footer>
+
+<!-- cart -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="cart" role="dialog" aria-modal="true" aria-labelledby="cartTitle" hidden>
+  <div class="drawer-head">
+    <h2 id="cartTitle">Your cart</h2>
+    <button class="icon-btn" id="cartClose" aria-label="Close cart">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="ship">
+    <div class="ship-bar"><i id="shipBar"></i></div>
+    <p class="mono" id="shipNote">Free shipping over $300</p>
+  </div>
+  <ul class="items" id="cartItems"></ul>
+  <div class="drawer-foot">
+    <div class="row"><span>Subtotal</span><b id="subtotal">$0</b></div>
+    <button class="btn btn-gold wide" id="checkout">Checkout</button>
+    <p class="fine">Demo store — no payment is taken and no order is placed.</p>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/vendor.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
